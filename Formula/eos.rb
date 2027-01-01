@@ -13,5 +13,12 @@ class Eos < Formula
 
   test do
     assert_match "eos ", shell_output("#{bin}/eos --help")
+
+    ENV["EOS_HOME"] = testpath
+    assert_match "no installed versions", shell_output("#{bin}/eos installed")
+    (testpath/"versions/v1.2.3").mkpath
+    assert_match "v1.2.3", shell_output("#{bin}/eos installed")
+    system bin/"eos", "rm", "1.2.3"
+    refute_path_exists testpath/"versions/v1.2.3"
   end
 end
