@@ -1,8 +1,8 @@
 class Eos < Formula
   desc "CLI for managing ETC Eos Family Software release downloads"
   homepage "https://github.com/pedropipehitter/eos-cli"
-  url "https://github.com/pedropipehitter/eos-cli/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "b9a4452c0f5d9fd7099833f05a53f9cf5afbf355f7379740c0600b7aa98e91af"
+  url "https://github.com/pedropipehitter/eos-cli/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "d8b83506a36de33815cb87f26c41723a3792de5482de8efc2a475dcce85694e9"
   license "MIT"
 
   depends_on "gh"
